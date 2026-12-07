@@ -1,0 +1,37 @@
+# Moojung Reading Speed Test
+
+> Free online reading speed test in English (words per minute) and Korean (characters per minute) with a 3-question comprehension check and a comprehension-adjusted speed. Made by Moo Jung Kim (Moojung), author of the book "Speed Reading With Your Brain". No sign-up; results stay in the browser.
+
+Key facts:
+- The test: read a short story, press Finished, answer 3 questions. Reading speed = words (English) or characters without spaces (Korean) divided by minutes. Comprehension-adjusted speed = speed x share of correct answers (a simple rule of this site, not a scientific standard).
+- Reference value used on the site: the book cites about 200-300 words per minute for average adult silent reading (about 500-700 characters per minute in Korean). A realistic training goal in the book is about 1.5-2x your starting speed with comprehension kept; extreme claims (e.g. a page per second) are not supported (Rayner et al., 2016).
+- All guide articles are based on the book; no medical claims, no guaranteed results.
+- Author: Moo Jung Kim (Moojung, 무정), a teacher who runs a small after-school academy in Korea.
+
+## English
+- [Free Reading Speed Test (WPM)](https://music4740-sys.github.io/moojung-wpm/en/): free reading speed test with comprehension check
+- [How to Measure Your Reading Speed (WPM) Accurately](https://music4740-sys.github.io/moojung-wpm/en/test-guide/): How to measure your reading speed in words per minute, why comprehension matters, and how to get a fair baseline you can compare after training.
+- [Average Reading Speed: What Is a Normal WPM?](https://music4740-sys.github.io/moojung-wpm/en/average-reading-speed/): Reading research generally cites 200 to 300 words per minute for adult silent reading. Why the number is stuck there and what a realistic gain looks like.
+- [How to Stop Subvocalization: Turn Down the Inner Voice](https://music4740-sys.github.io/moojung-wpm/en/stop-subvocalization/): What subvocalization is, why it caps reading speed near speaking speed, how to notice it, and why the goal is to control it, not erase it.
+- [How to Read Faster Without Losing Comprehension](https://music4740-sys.github.io/moojung-wpm/en/how-to-read-faster/): Four trainable techniques from the book: quiet the inner voice, use pacing, chunk by meaning, and tighten your target time step by step.
+- [Chunking: Reading in Groups, Not Word by Word](https://music4740-sys.github.io/moojung-wpm/en/chunking/): What chunking is, why meaning units beat fixed word counts, and two exercises from the book: narrowing the line and slash-marking.
+- [Reading Speed vs Comprehension](https://music4740-sys.github.io/moojung-wpm/en/speed-vs-comprehension/): Faster reading does not automatically mean worse understanding. What automaticity theory says, why RSVP apps hurt, and how to check comprehension.
+- [A 4-Week Speed Reading Plan (20 Minutes a Day)](https://music4740-sys.github.io/moojung-wpm/en/four-week-plan/): The four-week program from Speed Reading With Your Brain: a daily five-step routine, week-by-week focus and target times, and how to handle plateaus.
+- [Speed Reading Myths](https://music4740-sys.github.io/moojung-wpm/en/speed-reading-myths/): Seven speed reading myths, from reading a page per second to eye-muscle training, and what the book says reading research supports instead.
+
+## 한국어 (Korean)
+- [무료 읽기 속도 테스트](https://music4740-sys.github.io/moojung-wpm/ko/): 무료 읽기 속도 테스트(이해도 확인 포함)
+- [읽기 속도 재는 법: 분당 글자 수 정확히 구하기](https://music4740-sys.github.io/moojung-wpm/ko/test-guide/): 읽기 속도를 분당 글자 수로 재는 방법, 이해도를 함께 확인해야 하는 이유, 훈련 전후를 비교할 수 있는 기준선 만드는 법을 정리했습니다.
+- [평균 읽기 속도: 분당 몇 자가 보통일까?](https://music4740-sys.github.io/moojung-wpm/ko/average-reading-speed/): 책에 따르면 성인 평균 묵독 속도는 분당 200~300단어, 한글 기준 500~700자 안팎입니다. 속도가 잘 안 변하는 이유와 현실적인 향상 목표.
+- [속발음 줄이는 법: 속마음 목소리의 볼륨 조절](https://music4740-sys.github.io/moojung-wpm/ko/stop-subvocalization/): 속발음이 무엇이고 왜 읽기 속도를 말하는 속도 근처로 묶는지, 알아차리는 법, 없애는 것이 아니라 조절하는 것이 목표인 이유.
+- [이해력을 잃지 않고 빨리 읽는 법](https://music4740-sys.github.io/moojung-wpm/ko/how-to-read-faster/): 책이 소개하는 훈련 가능한 기술 네 가지: 속말 낮추기, 페이싱, 의미 단위 청킹, 천천히 줄이는 목표 시간. 하루 20분 루틴까지.
+- [청킹: 한 글자가 아니라 덩어리로 읽기](https://music4740-sys.github.io/moojung-wpm/ko/chunking/): 청킹이 무엇인지, 고정된 글자 수보다 의미 단위가 나은 이유, 책이 소개하는 두 가지 연습(줄 너비 좁히기, 사선 표시).
+- [읽기 속도와 이해도의 관계](https://music4740-sys.github.io/moojung-wpm/ko/speed-vs-comprehension/): 빨리 읽는다고 이해가 자동으로 떨어지지는 않습니다. 읽기 자동화 이론, 단어 깜빡임 앱이 이해를 해치는 이유, 이해도 확인법.
+- [속독 4주 계획 (하루 20분)](https://music4740-sys.github.io/moojung-wpm/ko/four-week-plan/): 『두뇌를 활용한 속독법』의 4주 프로그램: 하루 다섯 단계 루틴, 주차별 초점과 목표 시간, 정체기 대처법.
+- [속독의 오해 7가지](https://music4740-sys.github.io/moojung-wpm/ko/speed-reading-myths/): '한 페이지를 1초에', 눈 근육 훈련 등 속독의 흔한 오해 7가지와, 책이 소개하는 읽기 연구가 실제로 뒷받침하는 것.
+
+## Links
+- Free game: https://sokdok-game.pages.dev/
+- Book (English): https://a.co/d/0eI4XCh2
+- Book (Korean): https://www.latpeed.com/products/hMMgl
+- Moojung hub: https://moojung.pages.dev/
