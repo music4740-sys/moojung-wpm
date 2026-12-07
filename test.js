@@ -175,7 +175,7 @@
     var d = new Date(); d.setDate(d.getDate() + 28);
     var end = new Date(d.getTime()); end.setDate(end.getDate() + 1);
     var uid = "wpm-" + Date.now() + "-" + rand(1e6) + "@moojung";
-    var url = location.origin + "/" + D.lang + "/";
+    var url = location.origin + (D.base || "/") + D.lang + "/";
     var lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Moojung//Reading Speed Test//EN", "CALSCALE:GREGORIAN", "BEGIN:VEVENT",
       "UID:" + uid, "DTSTAMP:" + ymd(new Date()) + "T000000Z", "DTSTART;VALUE=DATE:" + ymd(d), "DTEND;VALUE=DATE:" + ymd(end),
       "SUMMARY:" + U.ics_title, "DESCRIPTION:" + U.ics_desc + " " + url, "URL:" + url, "END:VEVENT", "END:VCALENDAR"];
